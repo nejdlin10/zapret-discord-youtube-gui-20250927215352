@@ -1,11 +1,43 @@
 <div align="center">
 
-# <img src="https://cdn-icons-png.flaticon.com/128/5968/5968756.png" height=28 /> <a href="https://github.com/Flowseal/">Flowseal</a><a href="https://github.com/Flowseal/zapret-discord-youtube">/zapret-discord-youtube</a> <img src="https://cdn-icons-png.flaticon.com/128/1384/1384060.png" height=28 />
+# 🎯 Zapret Discord YouTube GUI
 
+**Графический интерфейс для zapret-discord-youtube с поддержкой автозапуска в Windows 11**
 
-Альтернатива https://github.com/bol-van/zapret-win-bundle  
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Windows%2011-green.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![GUI](https://img.shields.io/badge/GUI-tkinter-orange.svg)
+
+Альтернатива https://github.com/bol-van/zapret-win-bundle с современным GUI  
 Также вы можете материально поддержать оригинального разработчика zapret [тут](https://github.com/bol-van/zapret?tab=readme-ov-file#%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0)
+
 </div>
+
+## 🆕 Новинка: Графический интерфейс!
+
+🎉 **Теперь с GUI!** Управляйте zapret через удобный графический интерфейс:
+
+- 🖥️ **Современный интерфейс** - Простое управление одним кликом
+- 🚀 **Автозапуск Windows 11** - Task Scheduler, реестр, службы
+- 📊 **Мониторинг в реальном времени** - Статус, логи, диагностика
+- 🧪 **Тестирование сервисов** - Проверка Discord и YouTube
+- 📝 **Редактор списков** - Управление доменами и IP
+- 🔧 **Автодиагностика** - Решение проблем автоматически
+
+### 🚀 Быстрая установка GUI
+
+```bash
+# 1. Перейдите в папку gui
+cd gui
+
+# 2. Запустите установщик от имени администратора
+install_gui.bat
+
+# 3. Используйте ярлык "Zapret GUI" на рабочем столе
+```
+
+📖 **[Полная документация GUI](gui/README_GUI.md)** | 🚀 **[Быстрый старт](gui/QUICK_START.md)**
 
 > [!CAUTION]
 >
@@ -18,23 +50,57 @@
 > Но антивирусы склонны относить подобное к классам повышенного риска или хакерским инструментам.
 > В случае проблем используйте исключения или выключайте антивирус совсем.
 >
+> **💡 GUI автоматически диагностирует проблемы с антивирусами и предлагает решения!**
+>
 > **Выдержка из [`readme.md`](https://github.com/bol-van/zapret-win-bundle/blob/master/readme.md#%D0%B0%D0%BD%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D1%81%D1%8B) репозитория [bol-van/zapret-win-bundle](https://github.com/bol-van/zapret-win-bundle)*
 
 > [!IMPORTANT]
 > Все бинарные файлы в папке [`bin`](./bin) взяты из [zapret-win-bundle/zapret-winws](https://github.com/bol-van/zapret-win-bundle/tree/master/zapret-winws). Вы можете это проверить с помощью хэшей/контрольных сумм. Проверяйте, что запускаете, используя сборки из интернета!
 
-## ⚙️Использование
+## ⚙️ Использование
 
-1. Включите Secure DNS. В Chrome - "Использовать безопасный DNS", и выбрать поставщика услуг DNS (выбрать вариант, отличный от поставщика по умолчанию). В Firefox - "Включить DNS через HTTPS, используя: Максимальную защиту"
-    * В **Windows 11** поддерживается включение Secure DNS прямо в настройках - [инструкция тут](https://www.howtogeek.com/765940/how-to-enable-dns-over-https-on-windows-11/). Рекомендуется, если вы пользуетесь Windows 11
+### 🎯 Вариант 1: С графическим интерфейсом (рекомендуется)
 
-2. Загрузите архив (zip/rar) со [страницы последнего релиза](https://github.com/Flowseal/zapret-discord-youtube/releases/latest)
+1. **Включите Secure DNS** в браузере или Windows 11
+   - Chrome: "Использовать безопасный DNS" → выбрать поставщика
+   - Firefox: "DNS через HTTPS" → "Максимальная защита"
+   - Windows 11: [Настройки DNS](https://www.howtogeek.com/765940/how-to-enable-dns-over-https-on-windows-11/)
 
-3. Распакуйте содержимое архива по пути, который не содержит кириллицу/спец. символы
+2. **Скачайте проект** и распакуйте в папку без кириллицы
 
-4. Запустите нужный файл
+3. **Установите GUI**:
+   ```bash
+   cd gui
+   install_gui.bat  # Запустить от имени администратора
+   ```
 
-## ℹ️Краткие описания файлов
+4. **Запустите через ярлык** "Zapret GUI" на рабочем столе
+
+5. **Выберите стратегию** и нажмите "▶ Запустить"
+
+### 🖥️ Вариант 2: Классический (командная строка)
+
+1. Включите Secure DNS (см. выше)
+2. Загрузите архив со [страницы релизов](https://github.com/nejdlin10/zapret-discord-youtube-gui/releases/latest)
+3. Распакуйте в папку без кириллицы/спец. символов
+4. Запустите нужный `.bat` файл от имени администратора
+
+## 📁 Структура проекта
+
+```
+zapret-discord-youtube/
+├── 🎯 gui/                     # Графический интерфейс
+│   ├── zapret_gui.py          # Основное приложение
+│   ├── install_gui.bat        # Установщик GUI
+│   ├── utils/                 # Утилиты (автозапуск, тесты)
+│   └── docs/                  # Документация GUI
+├── general*.bat               # Стратегии обхода
+├── service.bat                # Служебные функции
+├── bin/                       # Исполняемые файлы
+└── lists/                     # Списки доменов и IP
+```
+
+## ℹ️ Краткие описания файлов
 
 - [**`general.bat ...`**](./general.bat) - запуск со стратегией для обхода блокировок  
   **Работоспособность той или иной стратегии зависит от многих факторов. Пробуйте разные стратегии (ALT, МГТС и другие), пока не найдёте рабочее для вас решение**
@@ -134,7 +200,29 @@ sc delete название_из_первого_шага
 - [`list-general.txt`](./lists/list-general.txt) для доменов (поддомены автоматически учитываются)
 - [`ipset-all.txt`](./lists/ipset-all.txt) для IP и подсетей
 
-## ⭐Поддержка проекта
+## 🆕 Что нового в GUI версии
+
+### ✨ Основные возможности GUI
+- 🖥️ **Современный интерфейс** - Управление через удобный GUI
+- 🚀 **Автозапуск Windows 11** - Task Scheduler, реестр, службы
+- 📊 **Мониторинг** - Статус, логи, диагностика в реальном времени
+- 🧪 **Тестирование** - Проверка Discord, YouTube, сети
+- 📝 **Редактор списков** - Управление доменами и IP адресами
+- 🔧 **Автодиагностика** - Решение проблем автоматически
+- 📦 **Простая установка** - Автоматический установщик
+- 🎨 **Системный трей** - Работа в фоновом режиме
+
+### 🔧 Методы автозапуска
+1. **Task Scheduler** (рекомендуется) - Максимальная надежность
+2. **Реестр Windows** - Простота настройки
+3. **Службы Windows** - Для продвинутых пользователей
+
+### 📖 Документация GUI
+- 📚 [Полная документация](gui/README_GUI.md) - Подробное руководство
+- 🚀 [Быстрый старт](gui/QUICK_START.md) - 5-минутная установка
+- 🔧 [Развертывание в GitHub](DEPLOY_TO_GITHUB.md) - Для разработчиков
+
+## ⭐ Поддержка проекта
 
 Вы можете поддержать проект, поставив :star: этому репозиторию (сверху справа этой страницы)
 
@@ -156,4 +244,17 @@ sc delete название_из_первого_шага
 
 [![Contributors](https://contrib.rocks/image?repo=Flowseal/zapret-discord-youtube)](https://github.com/Flowseal/zapret-discord-youtube/graphs/contributors)
 
-💖 Отдельная благодарность разработчику [zapret](https://github.com/bol-van/zapret) - [bol-van](https://github.com/bol-van)
+💖 Отдельная благодарность:
+- **[bol-van](https://github.com/bol-van)** - разработчику оригинального [zapret](https://github.com/bol-van/zapret)
+- **[Flowseal](https://github.com/Flowseal)** - автору [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube)
+- **Сообществу** - за тестирование и обратную связь
+
+---
+
+<div align="center">
+
+**🎯 Попробуйте новый GUI - управление zapret стало еще проще!**
+
+[📥 Скачать](https://github.com/nejdlin10/zapret-discord-youtube-gui/releases) • [📖 Документация](gui/README_GUI.md) • [🚀 Быстрый старт](gui/QUICK_START.md)
+
+</div>

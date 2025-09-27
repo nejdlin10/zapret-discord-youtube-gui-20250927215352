@@ -1,0 +1,14 @@
+{
+  "last_strategy": "general.bat",
+  "auto_start_on_launch": false,
+  "minimize_to_tray": true,
+  "check_updates": true,
+  "theme": "default",
+  "zapret_path": "",
+  "autostart_method": "task_scheduler",
+  "log_level": "INFO",
+  "network_test_timeout": 10,
+  "update_check_interval": 86400,
+  "window_geometry": "800x600",
+  "window_position": "center"
+}

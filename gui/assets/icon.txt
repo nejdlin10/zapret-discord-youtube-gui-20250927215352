@@ -1,0 +1,2 @@
+Zapret GUI Icon Placeholder
+Для создания иконки запустите create_icon.py на Windows с установленным Pillow
